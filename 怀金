@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>怀金有道</title>
+<style>
+body{
+margin:0;
+background:#0b0b0b;
+color:#fff;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+}
+h1{
+font-size:64px;
+margin:0;
+}
+p{
+font-size:22px;
+color:#999;
+margin-top:20px;
+}
+button{
+margin-top:40px;
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:999px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div>
+<h1>怀金有道</h1>
+<p>探索 AI · 副业 · 知识变现</p>
+<button>敬请期待</button>
+</div>
+
+</body>
+</html>
